@@ -1,0 +1,24 @@
+JOURNAL DE TRANSFERTS - INSTALLATION SUR iPAD
+
+Contenu : index.html, sw.js, manifest.webmanifest, icon-180.png, icon-512.png.
+Ces 5 fichiers doivent rester ensemble, dans le même dossier.
+
+1. Mettre les fichiers en ligne (une seule fois)
+   Exemple avec GitHub Pages (gratuit) :
+   - Crée un compte sur github.com, puis un nouveau dépôt public (ex. "journal").
+   - "Add file" > "Upload files", sélectionne les 5 fichiers, puis "Commit changes".
+   - Dans "Settings" > "Pages", choisis la branche "main" et le dossier "/ (root)", puis "Save".
+   - Après 1 à 2 minutes, l'adresse https://TON-NOM.github.io/journal/ est active.
+   (Alternative depuis un ordinateur : Netlify Drop, glisser le dossier sur app.netlify.com/drop.)
+   Seul le code est en ligne. Tes missions et ton budget restent sur ton iPad.
+
+2. Installer sur l'iPad
+   - Ouvre l'adresse dans Safari.
+   - Touche Partager, puis "Sur l'écran d'accueil", puis "Ajouter".
+   - Ouvre l'app depuis son icône. Elle s'ouvre en plein écran et fonctionne hors ligne
+     après la première ouverture.
+
+3. Sauvegardes
+   - Fais "Sauvegarde" dans la liste des missions au moins une fois par semaine.
+   - Pour une mise à jour de l'app : remplace les fichiers en ligne et change "journal-v1" dans sw.js
+     (par exemple "journal-v2") pour forcer l'actualisation.
